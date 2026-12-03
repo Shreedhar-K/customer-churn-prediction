@@ -1,0 +1,9 @@
+{
+    "champion_model": "XGBoost (Tuned)",
+    "cv_roc_auc": 0.8499,
+    "test_roc_auc": 0.8464,
+    "test_pr_auc": 0.6633,
+    "test_recall": 0.8048,
+    "test_precision": 0.5076,
+    "test_f1": 0.6225
+}
